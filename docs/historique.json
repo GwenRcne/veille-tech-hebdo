@@ -1,5 +1,26 @@
 [
   {
+    "numero_semaine": 50,
+    "nom_site": "JDN : Derniers contenus",
+    "date_maj": "07/12/2026",
+    "articles": [
+      {
+        "titre": "Contre toute attente, la fonction trésorerie s'est enfin mise à l'IA",
+        "lien": "https://www.journaldunet.com/fintech/1547863-alex/",
+        "description": "<a href=\"https://www.journaldunet.com/fintech/1547863-alex/\"><img align=\"left\" hspace=\"5\" src=\"https://img-0.journaldunet.com/zeny73WASLCl4F1GLP35PrHUm-o=/1280x/smart/8ad26ed81a134d02b8ed6ae61dc6d987/user-jdn/39525852-alexandra-sommer.jpg\" vspace=\"0\" /></a>Contre toute attente, la trésorerie d'entreprise s'est mise à l'IA. Cash forecasting, détection de fraude, reporting : l'accélération est réelle.",
+        "date": "Mon, 07 Dec 2026 16:33:16 +0100",
+        "resume": "Contre toute attente, la fonction trésorerie s'est enfin mise à l'IA. <a href=\"https://www.journaldunet.com/fintech/1547863-alex/\"><img align=\"left\" hspace=\"5\" src=\"https://img-0.journaldunet.com/zeny..."
+      },
+      {
+        "titre": "\"Notre employé IA Viktor deviendra le mode de gestion par défaut des entreprises\"",
+        "lien": "https://www.journaldunet.com/intelligence-artificielle/1559891-nous-voulons-faire-de-notre-employe-ia-viktor-le-mode-de-gestion-par-defaut-des-entreprises/",
+        "description": "<a href=\"https://www.journaldunet.com/intelligence-artificielle/1559891-nous-voulons-faire-de-notre-employe-ia-viktor-le-mode-de-gestion-par-defaut-des-entreprises/\"><img align=\"left\" hspace=\"5\" src=\"https://img-0.journaldunet.com/pfshBPXjts3uDNY9OHf_LREekjg=/1280x/smart/7dabb741bf3244fdb1514c973f26f43c/ccmcms-jdn/39547504.png\" vspace=\"0\" /></a>L'américain Viktor lève 100 millions de dollars pour développer son \"employé IA\". Son CEO et cofondateur détaille au JDN le fonctionnement de l'agent et sa vision des entreprises de demain.",
+        "date": "Mon, 07 Dec 2026 16:00:10 +0100",
+        "resume": "\"Notre employé IA Viktor deviendra le mode de gestion par défaut des entreprises\". <a href=\"https://www.journaldunet.com/intelligence-artificielle/1559891-nous-voulons-faire-de-notre-employe-ia-viktor..."
+      }
+    ]
+  },
+  {
     "numero_semaine": 49,
     "nom_site": "TechCrunch",
     "date_maj": "30/11/2026",
