@@ -1,5 +1,26 @@
 [
   {
+    "numero_semaine": 51,
+    "nom_site": "Le Monde Informatique",
+    "date_maj": "15/12/2026",
+    "articles": [
+      {
+        "titre": "Stag lève 10,2 M$ pour anticiper les défaillances liées au code généré par IA",
+        "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/stag-leve-10-2-m-pour-anticiper-les-defaillances-liees-au-code-genere-par-ia",
+        "description": "La start-up américaine Stag a bouclé un tour de table d'amorçage de 10,2 M$ pour développer sa plateforme de simulation des changements logiciels et d'infrastructure. Son objectif est de détecter les effets de bord avant leur déploiement, à l'heure où les outils d'IA accélèrent la production de code.",
+        "date": "Mon, 14 Dec 2026 15:24:27 GMT",
+        "resume": "Stag lève 10,2 M$ pour anticiper les défaillances liées au code généré par IA. La start-up américaine Stag a bouclé un tour de table d'amorçage de 10,2 M$ pour développer sa plateforme de simulation d..."
+      },
+      {
+        "titre": "Microsoft corrige en urgence une faille IIS déjà exploitée par des pirates",
+        "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-corrige-en-urgence-une-faille-iis-deja-exploitee-par-des-pirates",
+        "description": "Référencée CVE-2026-105519, elle permet notamment de contourner certaines restrictions d'accès aux applications et pourrait conduire à une exécution de code à distance. Les entreprises doivent prioriser les serveurs exposés à Internet.",
+        "date": "Mon, 14 Dec 2026 14:44:55 GMT",
+        "resume": "Microsoft corrige en urgence une faille IIS déjà exploitée par des pirates. Référencée CVE-2026-105519, elle permet notamment de contourner certaines restrictions d'accès aux applications et pourrait ..."
+      }
+    ]
+  },
+  {
     "numero_semaine": 50,
     "nom_site": "JDN : Derniers contenus",
     "date_maj": "07/12/2026",
