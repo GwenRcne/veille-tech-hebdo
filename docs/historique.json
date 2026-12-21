@@ -1,5 +1,26 @@
 [
   {
+    "numero_semaine": 52,
+    "nom_site": "Cloudflare Blog",
+    "date_maj": "21/12/2026",
+    "articles": [
+      {
+        "titre": "Introducing global rate limiting",
+        "lien": "https://blog.cloudflare.com/global-rate-limiting/",
+        "description": "Cloudflare's new global rate limiting protects origin servers from highly distributed attacks. Learn how we built a tiered, push-based replication system to synchronize counters across our edge network without sacrificing performance.",
+        "date": "Mon, 21 Dec 2026 14:00:00 GMT",
+        "resume": "Introducing global rate limiting. Cloudflare's new global rate limiting protects origin servers from highly distributed attacks. Learn how we built a tiered, push-based replication system to synchroni..."
+      },
+      {
+        "titre": "Observing BGP during an RPKI outage",
+        "lien": "https://blog.cloudflare.com/bgp-during-rpki-outage/",
+        "description": "On November 18, 2026, the RIPE NCC published a renewed RPKI Trust Anchor certificate that caused an RPKI outage for some networks. Here we take a look at how this RPKI outage impacted BGP, and suggest mitigations for the future.",
+        "date": "Fri, 18 Dec 2026 16:45:08 GMT",
+        "resume": "Observing BGP during an RPKI outage. On November 18, 2026, the RIPE NCC published a renewed RPKI Trust Anchor certificate that caused an RPKI outage for some networks. Here we take a look at how this ..."
+      }
+    ]
+  },
+  {
     "numero_semaine": 51,
     "nom_site": "Le Monde Informatique",
     "date_maj": "15/12/2026",
